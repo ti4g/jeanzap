@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:jeanzap-eletro.shop)",
+      "WebFetch(domain:ti4g.github.io)"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Cadastro – JeanZap Eletro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="topbar-logo">
+      <img class="topbar-mascot" src="images/bob_agiota.png" alt="" width="40" height="40" />
+      <img class="topbar-brand-img" src="images/logo.png" alt="" onerror="this.style.display='none'" />
+      <span class="topbar-title">JeanZap Eletro</span>
+    </a>
+    <nav class="topbar-nav">
+      <a href="cart.html" class="topbar-link cart-link">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        Carrinho
+        <span class="cart-badge" id="cartCount">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <span>JeanZap Eletro</span>
+      </div>
+      <h1>Criar conta</h1>
+      <form onsubmit="return false;">
+        <div class="form-field">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" placeholder="Seu nome" autocomplete="name" />
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="seu@email.com" autocomplete="email" />
+        </div>
+        <div class="form-field">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" placeholder="••••••••" autocomplete="new-password" />
+        </div>
+        <div class="form-field">
+          <label for="whatsapp">WhatsApp (com DDD)</label>
+          <input type="tel" id="whatsapp" placeholder="(21) 99999-9999" autocomplete="tel" />
+        </div>
+        <div class="form-field">
+          <label for="endereco">Endereço de entrega</label>
+          <input type="text" id="endereco" placeholder="Rua, número, bairro, cidade" autocomplete="street-address" />
+        </div>
+        <button type="submit" class="btn-auth">Cadastrar</button>
+      </form>
+      <p class="auth-alt">Já tem conta? <a href="login.html">Entre aqui</a></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-copy">&copy; 2026 JeanZap Eletro. Todos os direitos reservados. By: 404Dev</p>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>
